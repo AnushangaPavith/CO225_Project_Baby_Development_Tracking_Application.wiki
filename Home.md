@@ -36,7 +36,7 @@ The Room persistence library provides an abstraction layer over SQLite to allow 
 <img src="https://user-images.githubusercontent.com/73495458/155275219-95cfee64-fcdf-4e5b-ae73-52f6f9cce7c9.png" width="650">
 
 ## Database
-When an user register a baby to the application, necessary data is stored in the database. There are 3 tables that store baby's data.
+When an user register a baby to the application, necessary data is stored in the database. There are 3 tables that store baby's data.   
 user_data table:    
 | Name | Date_of_Birth | Gender | BirthWeight | BirthHeight |
 |------|---------------|--------|-------------|-------------|      
