@@ -17,3 +17,4 @@ next vaccination date is nearby, when weight or height are not within the standa
 ## Technology Stack
 
 ### Android Studio
+Android Studio is the official integrated development environment (IDE) for Google's Android operating system. 
