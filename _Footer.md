@@ -1,2 +1,2 @@
-# Sample Home Page(Didula)
-general information about our project
+# Baby Development Tracking Application (Android)
+## Project Description
