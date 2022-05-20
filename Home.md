@@ -82,7 +82,8 @@ vaccine:
 
 ## UI
 #### Home page
-<img src="https://drive.google.com/file/d/1r0BqAUBBfRJ13c0iZC6JBro_rGLeEdVl/view?usp=drivesdk" width="200">
+<img src="https://user-images.githubusercontent.com/73495458/169451539-da0d1795-df91-4b2c-be2a-50a3b7ef34ee.jpg" width="200">
+
 
 #### Vaccination details page
 
